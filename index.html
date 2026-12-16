@@ -17,7 +17,24 @@
         }
 
         body {
-            background-color: #ffffff;
+            background: linear-gradient(
+                45deg,
+                #ff0000,
+                #ff8000,
+                #ffff00,
+                #80ff00,
+                #00ff00,
+                #00ff80,
+                #00ffff,
+                #0080ff,
+                #0000ff,
+                #8000ff,
+                #ff00ff,
+                #ff0080,
+                #ff0000
+            );
+            background-size: 400% 400%;
+            animation: rainbow 8s linear infinite;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -26,12 +43,19 @@
             font-family: Arial, Helvetica, sans-serif;
         }
 
+        @keyframes rainbow {
+            0%   { background-position: 0% 50%; }
+            50%  { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
         .cat-gif {
             max-width: 90vw;
             max-height: 60vh;
             width: auto;
             height: auto;
             object-fit: contain;
+            border-radius: 12px;
         }
 
         .troll-list {
@@ -39,7 +63,8 @@
             text-align: center;
             line-height: 1.8;
             font-size: 18px;
-            color: #111;
+            color: #ffffff;
+            text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
             max-width: 900px;
         }
 
